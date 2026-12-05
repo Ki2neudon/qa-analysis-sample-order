@@ -1,0 +1,13 @@
+{
+  "name": "order-processing-sample",
+  "version": "1.0.0",
+  "description": "受注処理システム",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "test": "node --no-warnings --test \"test/*.test.js\""
+  }
+}
